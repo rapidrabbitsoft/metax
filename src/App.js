@@ -12,7 +12,7 @@ import ConfigNavbar from './components/ConfigNavbar';
 function App() {
   const [advancedMode, setAdvancedMode] = useState(() => {
     // Initialize from localStorage, default to false if not set
-    const saved = localStorage.getItem('faviconx-advanced-mode');
+    const saved = localStorage.getItem('metx-advanced-mode');
     return saved ? JSON.parse(saved) : false;
   });
   const [activeTab, setActiveTab] = useState('icons');
@@ -153,7 +153,7 @@ function App() {
       const url = URL.createObjectURL(content);
       const a = document.createElement('a');
       a.href = url;
-      a.download = 'faviconx-project.zip';
+      a.download = 'metx-project.zip';
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
@@ -198,13 +198,15 @@ function App() {
   }, []);
 
   // Handle advanced mode toggle
-  const handleAdvancedModeToggle = useCallback((e) => {
-    setAdvancedMode(e.target.checked);
-  }, []);
+  const handleAdvancedModeToggle = useCallback(() => {
+    const newMode = !advancedMode;
+    setAdvancedMode(newMode);
+    localStorage.setItem('metx-advanced-mode', JSON.stringify(advancedMode));
+  }, [advancedMode]);
 
   // Persist advanced mode to localStorage whenever it changes
   useEffect(() => {
-    localStorage.setItem('faviconx-advanced-mode', JSON.stringify(advancedMode));
+    localStorage.setItem('metx-advanced-mode', JSON.stringify(advancedMode));
   }, [advancedMode]);
 
   // Gather all relevant app state for saving
@@ -233,14 +235,23 @@ function App() {
         currentConfigId={currentConfigId}
         setCurrentConfigId={setCurrentConfigId}
       />
-      <Container fluid className="py-4">
+      <Container fluid className="px-4 py-3">
+        <Row className="align-items-center">
+          <Col>
+            <h1 className="h3 mb-0">
+              <i className="bi bi-gear-fill me-2"></i>
+              MetX
+            </h1>
+            <small className="text-muted">Favicon & Meta Generator</small>
+          </Col>
+        </Row>
         <Row>
           <Col>
             {/* Header */}
             <header className="text-center mb-4">
               <h1 className="display-4 fw-bold text-primary mb-2">
                 <i className="bi bi-palette-fill me-3"></i>
-                FaviconX
+                MetX
               </h1>
               <p className="lead text-muted mb-3">
                 Generate favicons, meta tags, robots.txt, humans.txt, web manifest files, and app store screenshots
@@ -348,20 +359,18 @@ function App() {
             </Tab.Content>
 
             {/* Footer */}
-            <footer className="text-center mt-5 pt-4 border-top">
-              <p className="text-muted small mb-2">
-                Made with <i className="bi bi-heart-fill text-danger"></i> by the FaviconX Team
-              </p>
-              <p className="text-muted small">
-                <a href="https://github.com/faviconx/faviconx" className="text-decoration-none">
-                  <i className="bi bi-github me-1"></i>
-                  View on GitHub
+            <footer className="mt-auto py-3 text-center text-muted">
+              <small>
+                Made with <i className="bi bi-heart-fill text-danger"></i> by the MetX Team
+                <br />
+                <a href="https://github.com/metx/metx" className="text-decoration-none">
+                  <i className="bi bi-github me-1"></i>GitHub
                 </a>
                 {' • '}
-                <a href="https://github.com/faviconx/faviconx/issues" className="text-decoration-none">
-                  Report Issues
+                <a href="https://github.com/metx/metx/issues" className="text-decoration-none">
+                  <i className="bi bi-bug me-1"></i>Report Issues
                 </a>
-              </p>
+              </small>
             </footer>
           </Col>
         </Row>

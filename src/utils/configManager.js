@@ -1,6 +1,6 @@
 import { v4 as uuidv4 } from 'uuid';
 
-const STORAGE_KEY = 'faviconx-configs';
+const STORAGE_KEY = 'metx-configs';
 
 export function getAllConfigs() {
   const raw = localStorage.getItem(STORAGE_KEY);

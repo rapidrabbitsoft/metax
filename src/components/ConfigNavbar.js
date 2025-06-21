@@ -103,7 +103,7 @@ const ConfigNavbar = ({ appState, setAppState, currentConfigId, setCurrentConfig
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = 'faviconx-configs.json';
+    a.download = 'metx-configs.json';
     document.body.appendChild(a);
     a.click();
     document.body.removeChild(a);
@@ -166,7 +166,7 @@ const ConfigNavbar = ({ appState, setAppState, currentConfigId, setCurrentConfig
         <Container>
           <Navbar.Brand href="#home">
             <i className="bi bi-palette-fill me-2"></i>
-            FaviconX
+            MetX
             {currentConfigId && (
               <span className="ms-2 text-muted small">
                 ({configs.find(c => c.id === currentConfigId)?.name})

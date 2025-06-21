@@ -66,7 +66,7 @@ const ConfigManagerPanel = ({ appState, setAppState }) => {
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = 'faviconx-configs.json';
+    a.download = 'metx-configs.json';
     document.body.appendChild(a);
     a.click();
     document.body.removeChild(a);

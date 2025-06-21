@@ -1,0 +1,23 @@
+{
+  "name": "Test App",
+  "shortName": "Test",
+  "description": "A test progressive web app",
+  "startUrl": "/",
+  "display": "standalone",
+  "backgroundColor": "#ffffff",
+  "themeColor": "#007bff",
+  "orientation": "portrait",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

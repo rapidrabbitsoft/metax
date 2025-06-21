@@ -1,6 +1,6 @@
 {
-  "short_name": "FaviconX",
-  "name": "FaviconX - Favicon & Meta Generator",
+  "short_name": "MetX",
+  "name": "MetX - Favicon & Meta Generator",
   "description": "A modern Progressive Web App for generating favicons, meta tags, robots.txt, humans.txt, web manifest files, and app store screenshots",
   "icons": [
     {

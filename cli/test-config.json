@@ -1,0 +1,94 @@
+{
+  "advancedMode": false,
+  "activeTab": "icons",
+  "sharedFields": {
+    "siteName": "Test Website",
+    "siteUrl": "https://example.com",
+    "siteDescription": "A test website for favicon generation",
+    "manifestName": "Test App",
+    "manifestDescription": "A test progressive web app"
+  },
+  "faviconData": {
+    "sourceImage": "../test-logo.png",
+    "iconPath": "/icons",
+    "iconPrefixName": "icon",
+    "selectedSizes": {
+      "16x16": true,
+      "32x32": true,
+      "48x48": true,
+      "64x64": true,
+      "128x128": true
+    },
+    "visibleIconSizes": ["16x16", "32x32", "48x48", "64x64", "128x128"]
+  },
+  "metaData": {
+    "title": "Test Website",
+    "description": "A test website for favicon generation",
+    "keywords": "test, website, favicon",
+    "author": "Test Author",
+    "robots": "index, follow",
+    "viewport": "width=device-width, initial-scale=1.0",
+    "charset": "UTF-8",
+    "language": "en",
+    "ogTitle": "Test Website",
+    "ogDescription": "A test website for favicon generation",
+    "ogImage": "https://example.com/og-image.jpg",
+    "ogUrl": "https://example.com",
+    "ogType": "website",
+    "twitterCard": "summary_large_image",
+    "twitterSite": "@testuser",
+    "twitterCreator": "@testuser"
+  },
+  "robotsData": {
+    "userAgentGroups": [
+      {
+        "userAgent": "*",
+        "allow": ["/"],
+        "disallow": ["/admin", "/private"],
+        "crawlDelay": 1
+      }
+    ],
+    "sitemap": "https://example.com/sitemap.xml"
+  },
+  "humansData": {
+    "team": [
+      {
+        "name": "Test Developer",
+        "role": "Developer",
+        "contact": {
+          "email": "test@example.com",
+          "twitter": "@testdev"
+        }
+      }
+    ],
+    "site": {
+      "lastUpdate": "2024-01-01",
+      "language": "en",
+      "doctype": "HTML5",
+      "ide": "VS Code"
+    }
+  },
+  "manifestData": {
+    "name": "Test App",
+    "shortName": "Test",
+    "description": "A test progressive web app",
+    "startUrl": "/",
+    "display": "standalone",
+    "backgroundColor": "#ffffff",
+    "themeColor": "#007bff",
+    "orientation": "portrait",
+    "scope": "/",
+    "icons": [
+      {
+        "src": "/icons/icon-192x192.png",
+        "sizes": "192x192",
+        "type": "image/png"
+      },
+      {
+        "src": "/icons/icon-512x512.png",
+        "sizes": "512x512",
+        "type": "image/png"
+      }
+    ]
+  }
+} 

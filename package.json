@@ -1,5 +1,5 @@
 {
-  "name": "faviconx",
+  "name": "metx",
   "version": "1.0.0",
   "description": "A modern Progressive Web App for generating favicons, meta tags, robots.txt, humans.txt, web manifest files, and app store screenshots",
   "main": "index.js",
@@ -17,6 +17,7 @@
   },
   "dependencies": {
     "bootstrap": "^5.3.2",
+    "canvas": "^2.11.2",
     "file-saver": "^2.0.5",
     "jszip": "^3.10.1",
     "react": "^18.2.0",
@@ -47,7 +48,7 @@
       "last 1 safari version"
     ]
   },
-  "homepage": "https://faviconx.github.io/",
+  "homepage": "https://metx.github.io/",
   "keywords": [
     "favicon",
     "pwa",
@@ -59,14 +60,14 @@
     "react",
     "bootstrap"
   ],
-  "author": "FaviconX Team",
+  "author": "MetX Team",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/faviconx/faviconx.git"
+    "url": "https://github.com/metx/metx.git"
   },
   "bugs": {
-    "url": "https://github.com/faviconx/faviconx/issues"
+    "url": "https://github.com/metx/metx/issues"
   },
   "engines": {
     "node": ">=16.0.0",
